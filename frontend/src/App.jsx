@@ -156,7 +156,7 @@ function App() {
           <button
             type="submit"
             disabled={loading}
-            className="w-full bg-purple-500 hover:bg-purple-600 disabled:opacity-60 text-white font-semibold py-3 rounded-lg transition duration-200"
+            className="w-full bg-purple-400 hover:bg-purple-600 disabled:opacity-60 text-white font-semibold py-3 rounded-lg transition duration-200"
           >
             {loading ? "Saving..." : "Save Student"}
           </button>
