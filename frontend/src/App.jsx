@@ -91,7 +91,7 @@ function App() {
               onChange={handleChange}
               placeholder="Enter student name"
               required
-              className="w-full border border-slate-300 rounded-lg px-4 py-3 outline-none focus:ring-2 focus:ring-orange-400"
+              className="w-full border border-slate-300 rounded-lg px-4 py-3 outline-none focus:ring-2 focus:ring-purple-400"
             />
           </div>
 
@@ -107,7 +107,7 @@ function App() {
               placeholder="Enter age"
               min="1"
               required
-              className="w-full border border-slate-300 rounded-lg px-4 py-3 outline-none focus:ring-2 focus:ring-orange-400"
+              className="w-full border border-slate-300 rounded-lg px-4 py-3 outline-none focus:ring-2 focus:ring-purple-400"
             />
           </div>
 
@@ -124,7 +124,7 @@ function App() {
               min="0"
               max="100"
               required
-              className="w-full border border-slate-300 rounded-lg px-4 py-3 outline-none focus:ring-2 focus:ring-orange-400"
+              className="w-full border border-slate-300 rounded-lg px-4 py-3 outline-none focus:ring-2 focus:ring-purple-400"
             />
           </div>
 
@@ -139,7 +139,7 @@ function App() {
               onChange={handleChange}
               placeholder="Enter class"
               required
-              className="w-full border border-slate-300 rounded-lg px-4 py-3 outline-none focus:ring-2 focus:ring-orange-400"
+              className="w-full border border-slate-300 rounded-lg px-4 py-3 outline-none focus:ring-2 focus:ring-purple-400"
             />
           </div>
 
@@ -156,7 +156,7 @@ function App() {
           <button
             type="submit"
             disabled={loading}
-            className="w-full bg-purple-400 hover:bg-purple-600 disabled:opacity-60 text-white font-semibold py-3 rounded-lg transition duration-200"
+            className="w-full bg-purple-600 hover:bg-purple-600 disabled:opacity-60 text-white font-semibold py-3 rounded-lg transition duration-200"
           >
             {loading ? "Saving..." : "Save Student"}
           </button>
