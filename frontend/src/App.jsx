@@ -56,16 +56,20 @@ function App() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-100 flex items-center justify-center p-5">
-
+<div
+  style={{
+    background: "linear-gradient(135deg, #D8BFD8,#B39DDB)"
+  }}
+  className="min-h-screen flex items-center justify-center p-5"
+>
       <div className="w-full max-w-xl bg-white rounded-2xl shadow-xl p-8">
 
         <div className="text-center mb-8">
-          <div className="w-16 h-16 bg-orange-100 text-orange-600 rounded-full flex items-center justify-center text-3xl mx-auto mb-4">
+          <div className="w-16 h-16 bg-purple-200 text-purple-600 rounded-full flex items-center justify-center text-3xl mx-auto mb-4">
             🎓
           </div>
 
-          <h1 className="text-3xl font-bold text-slate-800">
+          <h1 className="text-3xl font-bold text-slate-800">  
             Student Registration
           </h1>
 
@@ -152,7 +156,7 @@ function App() {
           <button
             type="submit"
             disabled={loading}
-            className="w-full bg-orange-500 hover:bg-orange-600 disabled:opacity-60 text-white font-semibold py-3 rounded-lg transition duration-200"
+            className="w-full bg-purple-500 hover:bg-purple-600 disabled:opacity-60 text-white font-semibold py-3 rounded-lg transition duration-200"
           >
             {loading ? "Saving..." : "Save Student"}
           </button>
